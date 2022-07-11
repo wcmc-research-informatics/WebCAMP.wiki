@@ -1,4 +1,4 @@
-# About WebCAMP
+# WebCAMP
 
 WebCAMP (Web-based Center Administrative Management Program) is a software system that supports and promotes operational efficiency, tracking and evaluation at centers funded through the NIH's Clinical and Translational Science Award (CTSA) program. WebCAMP is also available for use at other similarly structured centers, such as institutionally funded clinical research centers and cancer centers. WebCAMP was originally developed through funding from the National Center for Research Resources and is currently supported and enhanced by the Weill Cornell Medicine CTSC in collaboration with the network of CTSAs that use the software.
 
