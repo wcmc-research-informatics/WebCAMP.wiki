@@ -1,15 +1,15 @@
-#Application and Review (ePAR)
+# Application and Review (ePAR)
 
-#Census and Protocol Tracking 
+# Census and Protocol Tracking 
 
-#Resource Requests and Utilization Tracking
+# Resource Requests and Utilization Tracking
 
-#Participant Scheduling
+# Participant Scheduling
 
-#Billing and Cost Sharing (rTABS)
+# Billing and Cost Sharing (rTABS)
 
-#Investigator Surveys (PROMPTR)
+# Investigator Surveys (PROMPTR)
 
-#CTSA Annual Reporting
+# CTSA Annual Reporting
 
-#General Reporting
+# General Reporting
