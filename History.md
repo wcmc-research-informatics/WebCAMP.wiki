@@ -1,5 +1,6 @@
 # WebCAMP History
 
+** Need to figure out how to make a timeline in html **
 <div class="timeline">
   <div class="outer">
     <div class="card">
