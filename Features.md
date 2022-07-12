@@ -92,3 +92,10 @@ The purpose of the CTSA Annual Reporting module in WebCAMP is to make maximum us
 3. Technology Transfer (Inventions and Drugs/Devices)
 
 # General Reporting
+WebCAMP offers a variety of reporting options, some specific to individual WebCAMP modules (e.g., scheduling reports and PDFs generated for CTSA Annual Reporting) and some drawing together data from many areas of WebCAMP to support tracking at a CTSA-wide level. Nearly all WebCAMP reports include options that can be selected at the time a report is run. Many reports are available in both on-screen and Excel-downloadable formats. In addition, CTSA hubs wishing to create entirely custom reports can do so in any scripting language supported on the WebCAMP server, and then embed links to these reports within the WebCAMP menu system.
+
+The latest addition to WebCAMP reporting capabilities are the new "Metrics and Outcomes Reports". These reports have been designed to address common cross-CTSA reporting needs. The figures to the right portray sample output from two specific Metrics and Outcomes Reports:
+
+* **Utilization Report,** which links utilization to outcomes such as publications, and can compute the iCite Relative Citation Ratio across a subset of publications;
+
+* **Common Metrics Report (Careers Metric),** which uses data collected in WebCAMP to generate the Careers Common Metric as part of the CTSA Program's national Common Metrics Initiative.
