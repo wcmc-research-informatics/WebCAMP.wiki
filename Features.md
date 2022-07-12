@@ -56,9 +56,39 @@ View bill sample here:
     <img src="https://ctsc.med.cornell.edu/WebCampSiteApp/img/funnel.JPG" width="600" />
 </p>
 
-
 # Investigator Surveys (PROMPTR)
 
+PROMPTR (Progress Reporting and Outcomes Measurement to Promote Translational Research) is WebCAMP's investigator survey module. It facilitates the reporting of progress and outcomes by investigators, trainees and alumni through specialized surveys. PROMPTR is versatile and is comprised of three main components: A survey designer; survey forms; and an administrative dashboard. Important features of PROMPTR surveys include:
+
+* Pre-population with data already known in WebCAMP: This feature eliminates the redundant reporting that often occurs with standalone survey instruments. Investigators are presented with existing data about their projects, and asked to simply apply any updates and verify that the information is complete and correct.
+
+* Direct and immediate flow of investigator responses into WebCAMP: PROMPTR surveys offer a direct window into WebCAMP for investigators, making updates available to WebCAMP's reporting tools immediately upon entry.
+
+* Customizability with structure: PROMPTR surveys are neither open-ended nor pre-defined. Instead, they offer a wide array of customizable pre-built forms that leverage WebCAMP's data elements to ensure integration of all input into the WebCAMP database, while also allowing sites to incorporate user-defined fields and forms in cases where the desired data are highly site-specific.
+
+* Data flow from Pubmed: PROMPTR utilizes a pubmed interface to facilitate the entry of new publications and reduce data-entry errors. An investigator providing information on a new peer-reviewed journal article can type Pubmed ID and allow WebCAMP to pull the entire citation from Pubmed automatically. Additionally, PROMPTR offers a search feature that lists all Pubmed articles linked to a particular investigator name. This search routine utilizes a unique algorithm for author name disambiguation, assisting in the correct identification of publications based on information in WebCAMP, even when the author name is a common name.
+
+* Data flow from PHS grants database: As with the Pubmed interface, WebCAMP is able to access a comprehensive PHS grant database housed at Weill Cornell Medicine and derived from data posted at the NIH ExPORTER site ,to assist investigators in finding and entering PHS grants they have received.
+
+PROMPTR surveys can be designed to center around either “projects” (typically research studies) or “people”. Common use cases for PROMPTR include (a) alumni follow-up surveys (where built-in form options include personal/updated contact information, URM status, current position/employment, publications and grants attained since graduation, and relationships with prior mentors); (b) data collection for CTSA Annual Report (where built-in form options include inclusion enrollment updates for human subject studies, updates to study team members, and publications, grants and inventions/patents resulting from CTSA support; (c) data collection for the participating faculty list in re-application training tables (where built-in form options include a mentoring record form compatible with NIH Training Table 2 and a “current grants” form). A structured, optional “Satisfaction” form is also available in PROMPTR to facilitate the collection of feedback on specific resources your hub has provided, or on your hub as a whole.
+
+<p align="center">
+    <img src="https://ctsc.med.cornell.edu/WebCampSiteApp/img/promptr.JPG" width="600" />
+</p>
+
 # CTSA Annual Reporting
+The purpose of the CTSA Annual Reporting module in WebCAMP is to make maximum use of data already collected in WebCAMP to facilitate the CTSA annual reporting process. It offers tools for:
+
+* **Compiling and managing the APR publication list:** Publications entered by CTSA staff or by investigators through PROMPTR flow directly into the publication list. Users can also use a WebCAMP tool to search Pubmed for current and past TL1, KL2 and UL1 grant numbers. The publication list is able to synchronize itself with data in PubMed and display information about Public Access Policy compliance for individual publications. In addition, it offers mechanisms for easy transfer of the WebCAMP publication list into MyNCBI, as well as a mechanism to transfer from MyNCBI to WebCAMP publications that may have been found by MyNCBI and are not yet in WebCAMP. When WebCAMP is used for publication compilation across successive years, it contains a history of which publications have been reported and can thereby prevent repeat reporting of the same publications, while enabling reporting of slightly older publications that may have been non-compliant in the past and have since then been brought into compliance.
+
+* Compiling trainee rosters and generating PDF versions of rosters, diversity tables, and training individual progress reports for upload to the RPPR.
+
+* Compiling pilot project list and generating PDF version of pilot progress reports in the NCATS-required format. Note that as of August 2021 (WebCAMP version 6.1c and later), WebCAMP is able to generate pilot progress reports in new NIH-defined template format that allows for the parsing of pilot progress reports for subsequent pooling data across CTSA sites.
+
+* Leveraging WebCAMP data to complete the following additional sections and, where applicable, printing PDF files uploadable to the RPPR:
+
+1. All Personnel Report
+2. Clinical trials
+3. Technology Transfer (Inventions and Drugs/Devices)
 
 # General Reporting
