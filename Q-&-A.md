@@ -132,5 +132,48 @@ We are using 6.0a. In PROMPTR I have modified the impact page instructions and c
 
 > You have found a bug in versions 6.0 and 6.0a. This is being fixed as a post-release update to both versions. If you would like to patch your site's code, this can be done by using a text editor to edit SourceCode/WebCAMP_ProgressReports/NoLogin/MainPageImpact.cfm and changing the word "OmitInvestigatorInstructions" to "OmitImpactInstructions", which appears once within this file. _Answered by Elizabeth Wood_
 
+---
+**Last update info: 07/28/2020 3:47PM**
+
+We are using WebCAMP 6.0a and have a couple of application types that have review committees (& paths & meetings) set up but now have to cancel completely the funding opportunity. What is the proper procedure to cancel that completely in WebCAMP? 
+
+> The most important aspect of this is to disable the application type and any associated NOI. In application type setup (General Options), you can uncheck the "enabled" checkbox and set the end date to a date in the past. (Setting end date to start date is recommended if the application type was never actually used.) If there is an associated NOI, you should also set its end date to a past date (or to be the same as its start date). Was the application type ever used (i.e., are there associated applications that have been begun or submitted)? Any applications begun but not submitted can be inactivated. Any applications submitted by never reviewed can be cancelled. This can all be done via the "Current/Past Applications" link by an application review coordinator or someone with read/write global administrative rights in ePAR. _Answered by Elizabeth Wood_
+
+---
+**Last update info: 07/26/2020 7:55AM**
+
+We are using 6.0a but do not use the review committee function in order to have the review date and award date on reports? . Is it best to create a review cmmittee anyway so that we can enter 
+
+> In order for ePAR to recognize application approval, review committees must exist, and each application must have a review path specified (consisting of at least one committee). An application is considered fully approved when there is a review outcome of "Approved" (on Composite Review page) for each committee within the review path. Once this is the case, and the "Finalize and notify PI" link has been used, ePAR will automatically transfer information from the approved application over the Census and Protocol Tracking, and will record an approval date in the permanent record in Census and Protocol Tracking. The date will default to the current date at the time of approval, but can be changed by modifying the approval date on the Composite Review page. When a change to approval date is made to Approval Date in the composite review page, this will cause the approval date in the permanent record to be automatically updated. Can you clarify which report you are viewing, where you wish to include review date and award date? _Answered by Elizabeth Wood_
+
+---
+**Last update info: 07/26/2020 7:43AM**
+
+We are using 6.0 but do not use the review committee function. I can no longer transfer individual awardee projects into C & PT - is that best done now by adding them within C & PT? 
+
+> It looks as if in version 6.0, the link previously labelled "Transfer to Census" has been re-labelled "Update Permanent Record". This labelling is misleading in the event that the permanent record does not yet exist. In version 6.0b, the labelling will change to "Create Permanent Record". Thank you for pointing out this issue, which may cause confusion. _Answered by Elizabeth Wood_
+
+---
+**Last update info: 07/26/2020 7:31AM**
+
+We are using 6.0a and I want to designate a staff person as a review coordinator. I have searched the review committee, reviewer, application type set up and user options and can't find it. Where is this found? Thank you!
+
+> Application type-specific review coordinators are specified in ePAR's Application Type Setup on the "Review Options" page. You can specify any number of application review coordinators per application type. _Answered by Elizabeth Wood_
+
+---
+**Last update info: 03/24/2020 3:55PM**
+
+How do you delete a user from within the application (without issuing sql commands)?
+
+> Because of its audit trail which links changes to user records, WebCAMP does not permit the deletion of users (and it is also not recommended using SQL). If you need to delete a user because it represents a duplicate record, you can do that by merging the record with the duplicate. This can be done within the "Code Tables" option in the WebCAMP "Data Setup" menu. You can also disable logins for a user by unchecking the "Enabled" checkbox in System Setup => Users and Privileges. _Answered by Elizabeth Wood_
+
+---
+**Last update info: 01/02/2020 8:50AM**
+
+when will WebCAMP 6 be available 
+
+> WebCAMP 6 went live at Weill Cornell this past Monday (the 30th). Overall, the roll-out has gone very smoothly - just one or two glitches that needed to be worked out. I will be on vacation next week. I expect to make WebCAMP 6 available to the national community the week I return (sometime between Monday, January 13 and Friday, January 17). _Answered by Elizabeth Wood_
+
+
 
 
