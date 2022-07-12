@@ -14,8 +14,31 @@ University of Kentucky CCTS
 http://cctswebcamp.uky.edu/SourceCode
 > Hi Asuri - This sounds like a site-specific issue so I will e-mail you separately to help resolve. _Answered by Elizabeth Wood_
 
+---
 **Last update info: 10/22/2021 1:52PM**
 
 Hi Liz, I just learned from Joe Hunt that you presented at the Evaluators’ meeting on 05/18/2021 and demonstrated some capabilities that WebCAMP has re: finding publications / grants that may result from their pilot funding. Would it be possible to upload that to this site so we can download?
 Thank you! (we are running 6.1a)
 > Hi Julie - I have placed the slides from that presentation in the "Recorded Webinars" folder. Not the perfect folder for them, but somewhere you can find them easily. The file is called "Presentation to Evaluators 2021 May.pdf". _Answered by Elizabeth Wood_
+
+---
+**Last update info: 04/21/2021 2:11PM**
+
+Similarly to my earlier question, is there a way to run a PROMPTR Custom Project Report for multiple project types, rather than running each project type separately? We would like to obtain cumulative data on the T stage and phase for example. Again, we are running 6.0b Thank you!
+> I think my answer to the prior question address this - let me know if not! _Answered by Elizabeth Wood_
+
+---
+**Last update info: 04/21/2021 2:08PM**
+We have been running protocol application type UDRs to capture our UD data with great success - thank you for this option. This allows us to report a particular application type to governing bodies. Is there a way to run this type of report for multiple application types, however? We are interested in capturing UD data across multiple application types. We are currently using 6.0b but will transition to 6.1 in June. Thank you
+> Currently, you can select "All" in the "Records to Include" page, "Application Type" field. However, there is not currently a built-in way to select a subset of application types - it is either one or all. However, in the "Records to Include" page you could use "Additional Criteria" to select a subset. For example, if you want to include all application types whose names include the word "pilot", you would type the following into "Additional Criteria":
+
+> SACAPP_PROTOCOL.SACAPP_SETUP IN (SELECT UNIQUEFIELD FROM SACAPP_SETUP WHERE SACAPP_SETUP LIKE '%pilot%')
+
+> Expanding on this, if you wanted to include all application types whose names containe EITHER TL1 or KL2, you could use:
+
+> SACAPP_PROTOCOL.SACAPP_SETUP IN (SELECT UNIQUEFIELD FROM SACAPP_SETUP WHERE SACAPP_SETUP LIKE '%KL2%' OR SACAPP_SETUP LIKE '%TL1%')
+
+> _Answered by Elizabeth Wood_
+
+---
+
