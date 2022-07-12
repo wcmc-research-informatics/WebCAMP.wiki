@@ -100,6 +100,23 @@ When deleting text in the PROMPTR field “investigator synonym” I can delete 
 
 > The "Investigator Synonym" field must have a value. The value is substituted anywhere the survey respondent is referenced in text within the survey. By design, if you blank out this field it will be replaced with the string "survey respondent". However, you should be able to modify the value to a preferred string (e.g., "inestigator", "PI", "trainee") as appropriate for the specific survey. _Answered by Elizabeth Wood_
 
+---
+**Last update info: 08/03/2020 1:29PM**
+We will be using 6.0a for a new type of funding request. Applications will sent to 1 of 8 different standing review teams depending on content. I need the name of the review team to show up in PROMPTR. Do I enter as a user defined field in ePAR or 
+
+> The review team name can be added as a user-defined field in ePAR, which will allow you to record it in a manner that will carry over to the "permanent record" (approved protocol record in PROTOCOL table) after approval. However, I'm not clear on how you would like to use the name of the review team in PROMPTR. Can you clarify? _Answered by Elizabeth Wood_
+
+---
+**Last update info: 07/30/2020 5:29PM**
+As a suggestion, during the next webinar could you include a brief summary of how the satisfaction survey option works? Thanks! 
+
+> Yes, absolutely. However, the PROMPTR Satisfaction Page is being officially released in version 6.0b. If this section is appearing in your PROMPTR configuration page, that may be because you are not using the latest build of v.6.0 or 6.0a. In the current build of both of these versions, it should not be visible (as the section was still a work-in-progress at the time of release of each of these versions). _Answered by Elizabeth Wood_
+
+---
+**Last update info: 07/30/2020 5:23PM**
+We are using 6.0a. In PROMPTR I have modified the impact page instructions and checked 'omit buildt in instructions' I still see the built in instructions though. Thoughts on where else to change? 
+
+> You have found a bug in versions 6.0 and 6.0a. This is being fixed as a post-release update to both versions. If you would like to patch your site's code, this can be done by using a text editor to edit SourceCode/WebCAMP_ProgressReports/NoLogin/MainPageImpact.cfm and changing the word "OmitInvestigatorInstructions" to "OmitImpactInstructions", which appears once within this file. _Answered by Elizabeth Wood_
 
 
 
