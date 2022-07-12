@@ -99,3 +99,11 @@ The latest addition to WebCAMP reporting capabilities are the new "Metrics and O
 * **Utilization Report,** which links utilization to outcomes such as publications, and can compute the iCite Relative Citation Ratio across a subset of publications;
 
 * **Common Metrics Report (Careers Metric),** which uses data collected in WebCAMP to generate the Careers Common Metric as part of the CTSA Program's national Common Metrics Initiative.
+
+<p align="center">
+    <img src="https://ctsc.med.cornell.edu/WebCampSiteApp/img/reporting_002.png" width="600" />
+</p>
+
+<p align="center">
+    <img src="https://ctsc.med.cornell.edu/WebCampSiteApp/img/reporting_003.png" width="600" />
+</p>
